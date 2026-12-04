@@ -21,8 +21,7 @@ export async function buildApp() {
       openapi: "3.0.3",
       info: {
         title: "CANOPY API",
-        description:
-          "API for the CANOPY student learning and resource platform.",
+        description: "API for the CANOPY student's platform.",
         version: "1.0.0",
       },
       servers: [
@@ -75,9 +74,18 @@ export async function buildApp() {
     },
   );
 
+  app.get("/test", async () => {
+    const data = await fetch("https://jsonplaceholder.typicode.com/photos/490");
+    const json = await data.json();
+    return {
+      data:json,
+      message: "I am just testing",
+    };
+  });
+
   // Register Swagger UI AFTER the API routes.
   await app.register(swaggerUI, {
-    routePrefix: "/documentation",
+    routePrefix: "/docs",
     uiConfig: {
       docExpansion: "list",
       deepLinking: true,
@@ -85,7 +93,6 @@ export async function buildApp() {
   });
 
   await app.ready();
-
 
   return app;
 }
