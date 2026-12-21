@@ -1,8 +1,7 @@
 import Fastify from "fastify";
 import helmet from "@fastify/helmet";
 import cors from "@fastify/cors";
-import swagger from "@fastify/swagger";
-import swaggerUI from "@fastify/swagger-ui";
+import { registerSwagger, registerSwaggerUI } from "./plugins/swagger.js";
 
 export async function buildApp() {
   const app = Fastify({
@@ -15,39 +14,9 @@ export async function buildApp() {
     origin: "*",
   });
 
-  // Register Swagger BEFORE defining routes.
-  await app.register(swagger, {
-    openapi: {
-      openapi: "3.0.3",
-      info: {
-        title: "CANOPY API",
-        description: "API for the CANOPY student's platform.",
-        version: "1.0.0",
-      },
-      servers: [
-        {
-          url: "http://localhost:3000",
-          description: "local development server",
-        },
-      ],
-      tags: [
-        {
-          name: "System",
-          description: "System and health endpoints",
-        },
-        {
-          name: "Resources",
-          description: "Academic learning resources",
-        },
-        {
-          name: "Users",
-          description: "User account operations",
-        },
-      ],
-    },
-  });
+  //register swagger before routes to ensure that the OpenAPI specification is generated correctly
+  await registerSwagger(app);
 
-  // Register the health endpoint.
   app.get(
     "/api/v1/health",
     {
@@ -83,16 +52,7 @@ export async function buildApp() {
     };
   });
 
-  // Register Swagger UI AFTER the API routes.
-  await app.register(swaggerUI, {
-    routePrefix: "/docs",
-    uiConfig: {
-      docExpansion: "list",
-      deepLinking: true,
-    },
-  });
-
-  await app.ready();
+  await registerSwaggerUI(app);
 
   return app;
 }
