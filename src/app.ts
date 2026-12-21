@@ -27,7 +27,7 @@ export async function buildApp() {
       servers: [
         {
           url: "http://localhost:3000",
-          description: "Local development server",
+          description: "local development server",
         },
       ],
       tags: [
@@ -75,10 +75,10 @@ export async function buildApp() {
   );
 
   app.get("/test", async () => {
-    const data = await fetch("https://jsonplaceholder.typicode.com/photos/490");
+    const data = await fetch("https://jsonplaceholder.typicode.com/comments");
     const json = await data.json();
     return {
-      data:json,
+      data: json,
       message: "I am just testing",
     };
   });
