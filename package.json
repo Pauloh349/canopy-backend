@@ -28,6 +28,7 @@
     "@fastify/swagger-ui": "^6.1.5",
     "dotenv": "^18.0.10",
     "fastify": "^5.12.8",
+    "nanoid": "^6.0.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {

@@ -9,6 +9,7 @@ export const healthOpts = {
       200: {
         type: "object",
         properties: {
+          userId: { type: "string" },
           status: { type: "string" },
           name: { type: "string" },
           currentDate: { type: "string" },
