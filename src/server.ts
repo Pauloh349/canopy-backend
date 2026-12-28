@@ -8,7 +8,7 @@ const start = async () => {
     const port = Number(process.env.PORT) || 3000;
 
     await app.listen({
-      port,
+      port, 
       host: "0.0.0.0",
     });
 

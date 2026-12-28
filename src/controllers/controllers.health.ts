@@ -6,17 +6,6 @@ export const checkHealth = () => {
     userId: generateUserId(),
     status: "ok",
     name: "CANOPY API",
-    currentDate:
-      date.getDate() +
-      " " +
-      date.toLocaleString("default", { month: "short" }) +
-      " " +
-      date.getFullYear() +
-      " " +
-      date.getHours() +
-      ":" +
-      date.getMinutes() +
-      ":" +
-      date.getSeconds(),
+    currentDate: date.toLocaleString(),
   };
 };
