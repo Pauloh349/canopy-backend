@@ -7,6 +7,3 @@ export function generateUserId(): string {
 export function generateDocId(): string {
   return `${nanoid(6)}`;
 }
-
-console.log(generateUserId());
-console.log(generateDocId());

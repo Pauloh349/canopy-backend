@@ -15,7 +15,7 @@ export async function registerSwagger(app: FastifyInstance) {
       servers: [
         {
           url: "http://localhost:3000",
-          description: "local development server",
+          description: "Server endpoints",
         },
       ],
       tags: [
@@ -40,7 +40,7 @@ export async function registerSwaggerUI(app: FastifyInstance) {
   await app.register(swaggerUI, {
     routePrefix: "/docs",
     uiConfig: {
-      docExpansion: "list",
+      docExpansion: "none",
       deepLinking: true,
     },
   });

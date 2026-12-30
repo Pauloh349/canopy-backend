@@ -8,11 +8,11 @@ const start = async () => {
     const port = Number(process.env.PORT) || 3000;
 
     await app.listen({
-      port, 
+      port,
       host: "0.0.0.0",
     });
 
-    console.log(`CANOPY API is running on port ${port}`);
+    console.log(`Canopy API is running on port ${port}`);
   } catch (error) {
     console.error(error);
     process.exit(1);

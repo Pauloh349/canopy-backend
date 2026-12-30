@@ -6,6 +6,6 @@ export const checkHealth = () => {
     userId: generateUserId(),
     status: "ok",
     name: "CANOPY API",
-    currentDate: date.toLocaleString(),
+    currentDate: date.toLocaleString(), 
   };
 };

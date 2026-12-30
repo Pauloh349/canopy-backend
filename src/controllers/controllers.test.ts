@@ -4,6 +4,6 @@ export const testAPI = async () => {
   return {
     data: data,
     date: new Date().toLocaleDateString(),
-    time: new Date().toLocaleTimeString()
+    time: new Date().toLocaleTimeString(),
   };
 };
