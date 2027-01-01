@@ -1,4 +1,4 @@
-export const createBlogSchema = {
+export const createCommunityPostSchema = {
   body: {
     type: "object",
     required: ["title", "content"],
@@ -17,7 +17,7 @@ export const createBlogSchema = {
   },
 };
 
-export const blogResponseSchema = {
+export const communityPostResponseSchema = {
   type: "object",
   properties: {
     id: { type: "string" },

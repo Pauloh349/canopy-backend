@@ -28,6 +28,10 @@ export async function registerSwagger(app: FastifyInstance) {
           description: "Academic learning resources",
         },
         {
+          name: "Community posts",
+          description: "What students share as news, announcements",
+        },
+        {
           name: "Users",
           description: "User account operations",
         },

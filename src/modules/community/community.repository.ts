@@ -1,6 +1,6 @@
 import { generateDocId } from "../../utils/id.js";
 
-export interface Blog {
+export interface communityPost {
   id: string;
   userId: string;
   title: string;
@@ -8,11 +8,11 @@ export interface Blog {
   createdAt: string;
 }
 
-const blogs: Blog[] = [];
+const communityPosts: communityPost[] = [];
 
-export const blogsRepository = {
+export const communityRepository = {
   async create(userId: string, data: { title: string; content: string }) {
-    const blog: Blog = {
+    const communityPost: communityPost = {
       id: generateDocId(),
       userId,
       title: data.title,
@@ -20,16 +20,18 @@ export const blogsRepository = {
       createdAt: new Date().toISOString(),
     };
 
-    blogs.push(blog);
+    communityPosts.push(communityPost);
 
-    return blog;
+    return communityPost;
   },
 
   async getAll() {
-    return blogs;
+    return communityPosts;
   },
 
   async getById(id: string) {
-    return blogs.find((blog) => blog.id === id) || null;
+    return (
+      communityPosts.find((communityPost) => communityPost.id === id) || null
+    );
   },
 };

@@ -1,4 +1,4 @@
-# 🌿 CANOPY
+# CANOPY
 
 ### A student-centered platform for learning, sharing, and discovering knowledge.
 
@@ -10,7 +10,7 @@ The vision is to create a unified learning ecosystem where students can discover
 
 ---
 
-## 🚧 Project Status
+## Project Status
 
 CANOPY is currently in its early development stage. The project is being built from scratch, beginning with the backend infrastructure and gradually expanding into a complete student platform.
 
@@ -21,59 +21,56 @@ CANOPY is currently in its early development stage. The project is being built f
 | Database architecture | ⚪ Planned     |
 | Authentication        | ⚪ Planned     |
 | Resource management   | ⚪ Planned     |
-| API ecosystem         | ⚪ Planned     |
 | Frontend              | ⚪ Planned     |
 | Deployment            | ⚪ Planned     |
 
 ---
 
-## 🎯 Vision
+## Vision
 
 The goal of CANOPY is to build more than a repository of academic notes. It aims to become a digital environment where students can:
 
-- 📚 Access and discover academic resources.
-- 📝 Share notes, summaries, and learning materials.
-- 🔎 Search for relevant study content.
-- 🔖 Save and organize useful resources.
-- 👥 Learn from resources shared by other students.
-- 🧰 Access tools that support their academic journey.
-- 🔌 Utilize an API that enables integrations with other applications.
+- Access and discover academic resources.
+- Share notes, summaries, and learning materials.
+- Search for relevant study content.
+- Share campus updates, news to peers faster.
+- Provide a marketplace where business people can post their products.
+- Save and organize useful resources.
+- Learn from resources shared by other students.
+- Access tools that support their academic journey.
 
 ---
 
-## ✨ Planned Features
+## Planned Features
 
-### 📖 Learning Resources
+### Learning Resources
 
 A centralized library for academic materials, including notes, revision materials, past papers, summaries, and other educational content.
 
-### 🔍 Discovery & Search
+### Discovery & Search
 
 Explore resources through categories, tags, search, and personalized discovery.
 
-### 👤 Student Accounts
+### Student Accounts
 
 User profiles, authentication, and personalized experiences.
 
-### 🔖 Personal Workspace
+### Personal Workspace
 
 Save resources, build collections, and keep track of useful learning materials.
 
-### 📤 Resource Sharing
+### Resource Sharing
 
 Allow students to contribute resources and share knowledge with the wider learning community.
 
-### 🔌 CANOPY API
 
-A versioned REST API designed to support CANOPY's frontend and potential third-party integrations.
-
-### 🧠 Future Learning Tools
+### Future Learning Tools
 
 Explore intelligent study tools, resource analysis, revision assistance, and other learning-focused features.
 
 ---
 
-## 🏗️ Technology Stack
+## Technology Stack
 
 ### Backend
 
@@ -81,6 +78,9 @@ Explore intelligent study tools, resource analysis, revision assistance, and oth
 - [TypeScript](https://www.typescriptlang.org/) — Type-safe development
 - [Fastify](https://fastify.dev/) — Backend framework
 - [Zod](https://zod.dev/) — Validation
+
+### Object storage
+ - Cloudflare R2
 
 ### Database
 
@@ -98,7 +98,7 @@ Explore intelligent study tools, resource analysis, revision assistance, and oth
 
 ---
 
-## 🏛️ Architecture
+## Architecture
 
 CANOPY is being designed with a modular architecture to keep its components maintainable as the platform grows.
 
@@ -118,7 +118,7 @@ The initial backend will follow a modular structure, separating application conf
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 The planned structure will evolve as development progresses.
 
@@ -147,17 +147,16 @@ canopy/
 
 ---
 
-## 🗺️ Development Roadmap
+## Development Roadmap
 
 - [x] Define the project vision
 - [x] Establish initial technology choices
 - [x] Begin project documentation
-- [ ] Build the backend foundation
+- [x] Build the backend foundation
 - [ ] Configure the database
 - [ ] Implement authentication and authorization
 - [ ] Develop the resource management system
 - [ ] Build search and discovery
-- [ ] Implement the CANOPY API
 - [ ] Develop student workspace features
 - [ ] Build the frontend
 - [ ] Test, secure, and optimize
@@ -166,7 +165,7 @@ canopy/
 
 ---
 
-## 📓 Building in Public
+## Building in Public
 
 CANOPY is being developed from scratch, and the journey is being documented along the way.
 
@@ -182,7 +181,7 @@ The goal is not just to finish the project, but to understand the engineering be
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 Project documentation and development notes will be maintained in the [`docs/`](docs/) directory.
 
@@ -196,18 +195,14 @@ Project documentation and development notes will be maintained in the [`docs/`](
 
 ---
 
-## 🤝 Contributions
+## Contributions
 
 CANOPY is currently under active development. Contribution guidelines will be established as the project matures.
 
 ---
 
-## 📄 License
+## License
 
 The licensing model has not yet been determined.
 
 ---
-
-<p align="center">
-  Made with 🌱 while building something meaningful for students.
-</p>
